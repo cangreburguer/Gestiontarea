@@ -1,0 +1,14 @@
+C:\Users\fherdy\source\repos\Gestión\Gestión\bin\Debug\net8.0\Gestión.exe
+C:\Users\fherdy\source\repos\Gestión\Gestión\bin\Debug\net8.0\Gestión.deps.json
+C:\Users\fherdy\source\repos\Gestión\Gestión\bin\Debug\net8.0\Gestión.runtimeconfig.json
+C:\Users\fherdy\source\repos\Gestión\Gestión\bin\Debug\net8.0\Gestión.dll
+C:\Users\fherdy\source\repos\Gestión\Gestión\bin\Debug\net8.0\Gestión.pdb
+C:\Users\fherdy\source\repos\Gestión\Gestión\obj\Debug\net8.0\Gestión.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fherdy\source\repos\Gestión\Gestión\obj\Debug\net8.0\Gestión.AssemblyInfoInputs.cache
+C:\Users\fherdy\source\repos\Gestión\Gestión\obj\Debug\net8.0\Gestión.AssemblyInfo.cs
+C:\Users\fherdy\source\repos\Gestión\Gestión\obj\Debug\net8.0\Gestión.csproj.CoreCompileInputs.cache
+C:\Users\fherdy\source\repos\Gestión\Gestión\obj\Debug\net8.0\Gestión.dll
+C:\Users\fherdy\source\repos\Gestión\Gestión\obj\Debug\net8.0\refint\Gestión.dll
+C:\Users\fherdy\source\repos\Gestión\Gestión\obj\Debug\net8.0\Gestión.pdb
+C:\Users\fherdy\source\repos\Gestión\Gestión\obj\Debug\net8.0\Gestión.genruntimeconfig.cache
+C:\Users\fherdy\source\repos\Gestión\Gestión\obj\Debug\net8.0\ref\Gestión.dll
